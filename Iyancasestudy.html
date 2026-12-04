@@ -531,15 +531,24 @@ footer {
         font-size: 36px;
     }
 }
-    .live-btn {
-    display: inline-block;
+.live-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     padding: 12px 24px;
     background: #A90F2B;
-    color: #fff;
+    color: white;
     text-decoration: none;
     border-radius: 6px;
-    font-size: 14px;
     transition: 0.3s ease;
+}
+
+.live-dot {
+    width: 8px;
+    height: 8px;
+    background: #00ff66;
+    border-radius: 50%;
+    box-shadow: 0 0 6px #00ff66;
 }
 
 .live-btn:hover {
@@ -837,9 +846,10 @@ footer {
         View Figma Prototype
         <i class="fa-solid fa-arrow-up-right-from-square"></i>
     </a>
-    <a href="https://snowphiya.github.io/E-Commerce-Website/"
+      <a href="https://snowphiya.github.io/E-Commerce-Website/"
    target="_blank"
    class="live-btn">
+   <span class="live-dot"></span>
    Live Website ↗
 </a>
 </div>
