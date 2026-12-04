@@ -531,6 +531,21 @@ footer {
         font-size: 36px;
     }
 }
+    .live-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #A90F2B;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.live-btn:hover {
+    background: #800B21;
+    transform: translateY(-3px);
+}
 </style>
 </head>
 
@@ -822,7 +837,11 @@ footer {
         View Figma Prototype
         <i class="fa-solid fa-arrow-up-right-from-square"></i>
     </a>
-
+    <a href="https://snowphiya.github.io/E-Commerce-Website/"
+   target="_blank"
+   class="live-btn">
+   Live Website ↗
+</a>
 </div>
 
 </main>
@@ -830,6 +849,13 @@ footer {
 <footer>
     © 2026 Snowphiya. Designed & developed with creativity.
 </footer>
+<script>
+    document.querySelectorAll(".live-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        console.log("Opening Iyan Jewels website");
+    });
+});
+</script>
 
 </body>
 </html>
